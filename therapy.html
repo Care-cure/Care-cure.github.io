@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Therapy Services | Cupping Treatments in [City] | CuppingCare</title>
+  <meta name="description" content="Explore our professional cupping therapy services in [City]. Fire cupping, silicone cupping, full body treatments, and more. Book your appointment today." />
+  <meta name="keywords" content="cupping therapy [City], fire cupping, silicone cupping, cupping massage, hijama therapy [City]" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>" />
+  <style>
+    .service-detail {
+      padding: 60px 0;
+      border-bottom: 1px solid #e8eded;
+    }
+    .service-detail:last-child { border-bottom: none; }
+    .price-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--teal-pale);
+      color: var(--teal-dark);
+      padding: 8px 20px;
+      border-radius: var(--radius-pill);
+      font-weight: 700;
+      font-family: var(--font-serif);
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+    }
+    .duration-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--cream-dark);
+      color: var(--grey-dark);
+      padding: 6px 14px;
+      border-radius: var(--radius-pill);
+      font-size: 0.85rem;
+      font-weight: 500;
+      margin-bottom: 20px;
+      margin-left: 8px;
+    }
+    .includes-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin: 20px 0 28px;
+    }
+    .includes-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 0.9rem;
+      color: var(--text-body);
+    }
+    .includes-check { color: var(--teal); font-weight: 700; flex-shrink: 0; }
+    .service-nav {
+      background: var(--teal-pale);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      position: sticky;
+      top: 90px;
+    }
+    .service-nav-title {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--teal-dark);
+      margin-bottom: 16px;
+    }
+    .service-nav-link {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text-body);
+      transition: var(--transition);
+      margin-bottom: 4px;
+    }
+    .service-nav-link:hover, .service-nav-link.active-nav {
+      background: var(--teal);
+      color: var(--white);
+    }
+    .services-layout {
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 48px;
+      align-items: flex-start;
+    }
+    .service-icon-large {
+      width: 80px;
+      height: 80px;
+      border-radius: var(--radius-md);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+    @media (max-width: 900px) {
+      .services-layout { grid-template-columns: 1fr; }
+      .service-nav { position: static; }
+      .includes-list { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body class="page-transition">
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="index.html" class="nav-logo">
+          <span class="nav-logo-name">CuppingCare</span>
+          <span class="nav-logo-tagline">Wellness &amp; Training</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="therapy.html" class="nav-link active" aria-current="page">Therapy</a></li>
+          <li><a href="training.html" class="nav-link">Training</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="contact.html#book" class="btn btn-primary nav-cta">Book Appointment</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About Us</a>
+      <a href="therapy.html" class="nav-link">Therapy Services</a>
+      <a href="training.html" class="nav-link">Training Courses</a>
+      <a href="contact.html" class="nav-link">Contact Us</a>
+      <a href="contact.html#book" class="btn btn-primary">Book Appointment</a>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero-content">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span>/</span><span>Therapy Services</span>
+        </nav>
+        <h1>Cupping Therapy Treatments</h1>
+        <p>Professional, personalised cupping therapy in [City]. Each treatment is tailored to your body's unique needs and wellness goals.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO + BENEFITS STRIP -->
+  <section class="section-sm bg-teal-pale">
+    <div class="container">
+      <div class="trust-bar-inner" style="justify-content:flex-start;gap:40px;">
+        <div class="trust-item" style="color:var(--text-body);">
+          <span class="trust-icon">⏱</span><span>45–90 Minute Sessions</span>
+        </div>
+        <div class="trust-item" style="color:var(--text-body);">
+          <span class="trust-icon">🩺</span><span>Full Health Consultation Included</span>
+        </div>
+        <div class="trust-item" style="color:var(--text-body);">
+          <span class="trust-icon">🛡️</span><span>Safe &amp; Hygienic Practice</span>
+        </div>
+        <div class="trust-item" style="color:var(--text-body);">
+          <span class="trust-icon">📋</span><span>Aftercare Advice Provided</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES LIST -->
+  <section class="section">
+    <div class="container">
+      <div class="services-layout">
+
+        <!-- Sidebar Nav -->
+        <aside>
+          <nav class="service-nav" aria-label="Services navigation">
+            <div class="service-nav-title">Our Treatments</div>
+            <a href="#fire-cupping" class="service-nav-link active-nav" id="snav-fire">🔥 Fire Cupping</a>
+            <a href="#silicone-cupping" class="service-nav-link" id="snav-silicone">🫧 Silicone Cupping</a>
+            <a href="#full-body" class="service-nav-link" id="snav-full">🌿 Full Body</a>
+            <a href="#facial-cupping" class="service-nav-link" id="snav-facial">✨ Facial Cupping</a>
+            <a href="#sports-cupping" class="service-nav-link" id="snav-sports">⚡ Sports Recovery</a>
+            <a href="#hijama" class="service-nav-link" id="snav-hijama">💧 Hijama (Wet Cupping)</a>
+            <div style="margin-top:24px;">
+              <a href="contact.html#book" class="btn btn-primary" style="width:100%;justify-content:center;" id="sidebar-book-btn">Book Appointment</a>
+            </div>
+          </nav>
+        </aside>
+
+        <!-- Services -->
+        <main>
+          <!-- Fire Cupping -->
+          <article class="service-detail" id="fire-cupping">
+            <div class="service-icon-large" style="background:linear-gradient(135deg,#2d7a7a,#1a4a4a);" aria-hidden="true">🔥</div>
+            <span class="price-tag">From £[XX]</span>
+            <span class="duration-tag">⏱ 45–60 mins</span>
+            <h2 style="margin-bottom:14px;">Traditional Fire Cupping</h2>
+            <p>Our most popular treatment. Fire cupping uses glass cups and a flame to create suction on targeted areas of the body. The negative pressure created draws blood to the surface, releases muscle tension, and promotes the body's natural healing response.</p>
+            <p>Ideal for back pain, neck stiffness, shoulder tension, and poor circulation. Many clients notice significant relief after just one session.</p>
+            <div class="includes-list" role="list">
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>Initial health consultation</span></div>
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>Back &amp; shoulder focus available</span></div>
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>Targeted pain area treatment</span></div>
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>Aftercare guidance sheet</span></div>
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>Massage oil application</span></div>
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>Post-treatment advice</span></div>
+            </div>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;">
+              <a href="contact.html#book" class="btn btn-primary" id="book-fire-btn">Book Fire Cupping</a>
+              <a href="https://wa.me/[NUMBER]?text=Hello%2C+I%27d+like+to+book+a+fire+cupping+appointment." class="btn btn-outline" target="_blank" rel="noopener" id="wa-fire-btn">💬 WhatsApp Us</a>
+            </div>
+          </article>
+
+          <!-- Silicone Cupping -->
+          <article class="service-detail" id="silicone-cupping">
+            <div class="service-icon-large" style="background:linear-gradient(135deg,#4aa8a8,#2d7a7a);" aria-hidden="true">🫧</div>
+            <span class="price-tag">From £[XX]</span>
+            <span class="duration-tag">⏱ 45–60 mins</span>
+            <h2 style="margin-bottom:14px;">Silicone Cup Massage</h2>
+            <p>A gentler, flame-free alternative that is perfect for first-timers or those with sensitive skin. Flexible silicone cups glide across the skin in a dynamic massage technique that provides myofascial release, reduces fluid retention, and deeply relaxes tight muscles.</p>
+            <p>Particularly effective for lymphatic drainage, cellulite reduction, and relaxation massage.</p>
+            <div class="includes-list" role="list">
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>No fire involved — gentle &amp; safe</span></div>
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>Lymphatic drainage technique</span></div>
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>Cellulite reduction option</span></div>
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>Suitable for most skin types</span></div>
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>Relaxation focus available</span></div>
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>Aftercare guidance included</span></div>
+            </div>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;">
+              <a href="contact.html#book" class="btn btn-primary" id="book-silicone-btn">Book Silicone Cupping</a>
+              <a href="https://wa.me/[NUMBER]" class="btn btn-outline" target="_blank" rel="noopener">💬 WhatsApp Us</a>
+            </div>
+          </article>
+
+          <!-- Full Body -->
+          <article class="service-detail" id="full-body">
+            <div class="service-icon-large" style="background:linear-gradient(135deg,#c8843a,#8b5d2a);" aria-hidden="true">🌿</div>
+            <span class="price-tag">From £[XX]</span>
+            <span class="duration-tag">⏱ 75–90 mins</span>
+            <h2 style="margin-bottom:14px;">Full Body Cupping Treatment</h2>
+            <p>Our most comprehensive offering, combining fire cupping and silicone massage techniques across the full body. This deep-treatment experience systematically works through all major muscle groups, leaving you feeling completely restored and rejuvenated.</p>
+            <p>Ideal for those seeking a full reset — particularly popular with those managing chronic fatigue, fibromyalgia, or general systemic tension.</p>
+            <div class="includes-list" role="list">
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>Full body coverage</span></div>
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>Fire + silicone combination</span></div>
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>75–90 minute session</span></div>
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>Personalised pressure &amp; focus</span></div>
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>Aromatherapy oil option</span></div>
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>Comprehensive aftercare plan</span></div>
+            </div>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;">
+              <a href="contact.html#book" class="btn btn-primary" id="book-full-btn">Book Full Body</a>
+              <a href="https://wa.me/[NUMBER]" class="btn btn-outline" target="_blank" rel="noopener">💬 WhatsApp Us</a>
+            </div>
+          </article>
+
+          <!-- Facial Cupping -->
+          <article class="service-detail" id="facial-cupping">
+            <div class="service-icon-large" style="background:linear-gradient(135deg,#e8c3a0,#c8843a);" aria-hidden="true">✨</div>
+            <span class="price-tag">From £[XX]</span>
+            <span class="duration-tag">⏱ 30–45 mins</span>
+            <h2 style="margin-bottom:14px;">Facial Cupping &amp; Rejuvenation</h2>
+            <p>Using specially designed miniature cups, facial cupping increases blood circulation, reduces puffiness, stimulates collagen production, and gives the skin a naturally lifted, radiant appearance — without any needles or fillers.</p>
+            <p>An excellent natural alternative to expensive facial treatments, with visible results from your very first session.</p>
+            <div class="includes-list" role="list">
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>Collagen stimulation</span></div>
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>Puffiness &amp; under-eye care</span></div>
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>Jaw tension release</span></div>
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>Brightening &amp; glow effect</span></div>
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>Facial oil/serum included</span></div>
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>Skincare aftercare advice</span></div>
+            </div>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;">
+              <a href="contact.html#book" class="btn btn-primary" id="book-facial-btn">Book Facial Cupping</a>
+              <a href="https://wa.me/[NUMBER]" class="btn btn-outline" target="_blank" rel="noopener">💬 WhatsApp Us</a>
+            </div>
+          </article>
+
+          <!-- Sports -->
+          <article class="service-detail" id="sports-cupping">
+            <div class="service-icon-large" style="background:linear-gradient(135deg,#2c3e50,#1a4a4a);" aria-hidden="true">⚡</div>
+            <span class="price-tag">From £[XX]</span>
+            <span class="duration-tag">⏱ 45–60 mins</span>
+            <h2 style="margin-bottom:14px;">Sports Recovery Cupping</h2>
+            <p>Designed for athletes and active individuals, our sports cupping treatment targets overworked muscles, reduces lactic acid build-up, accelerates recovery time, and prevents injury. Used by professional athletes worldwide.</p>
+            <p>Combine with pre-event preparation or post-event recovery for optimal performance.</p>
+            <div class="includes-list" role="list">
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>Targeted muscle group focus</span></div>
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>Lactic acid reduction</span></div>
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>Injury prevention support</span></div>
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>Pre/post event options</span></div>
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>Stretching guidance included</span></div>
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>Recovery plan provided</span></div>
+            </div>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;">
+              <a href="contact.html#book" class="btn btn-primary" id="book-sports-btn">Book Sports Cupping</a>
+              <a href="https://wa.me/[NUMBER]" class="btn btn-outline" target="_blank" rel="noopener">💬 WhatsApp Us</a>
+            </div>
+          </article>
+
+          <!-- Hijama -->
+          <article class="service-detail" id="hijama">
+            <div class="service-icon-large" style="background:linear-gradient(135deg,#8e44ad,#1a4a4a);" aria-hidden="true">💧</div>
+            <span class="price-tag">From £[XX]</span>
+            <span class="duration-tag">⏱ 60–75 mins</span>
+            <h2 style="margin-bottom:14px;">Hijama (Wet Cupping) Therapy</h2>
+            <p>Hijama is a traditional Islamic medicine practice involving the application of cups followed by small, superficial skin incisions to draw out stagnant blood. It is believed to remove toxins, restore energy balance, and address a range of chronic conditions.</p>
+            <p>Performed by a qualified practitioner in a sterile, clinical environment with full adherence to hygiene protocols.</p>
+            <div class="includes-list" role="list">
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>Sterile, single-use equipment</span></div>
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>Full medical pre-screening</span></div>
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>Sunnah points &amp; custom points</span></div>
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>Post-treatment care provided</span></div>
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>Dietary guidance included</span></div>
+              <div class="includes-item" role="listitem"><span class="includes-check">✓</span><span>Private, respectful environment</span></div>
+            </div>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;">
+              <a href="contact.html#book" class="btn btn-primary" id="book-hijama-btn">Book Hijama Session</a>
+              <a href="https://wa.me/[NUMBER]" class="btn btn-outline" target="_blank" rel="noopener">💬 WhatsApp Us</a>
+            </div>
+          </article>
+        </main>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section bg-cream">
+    <div class="container">
+      <div class="text-center fade-in-up" style="margin-bottom:40px;">
+        <span class="section-label">Common Questions</span>
+        <h2>Therapy FAQs</h2>
+        <p class="section-subtitle">Everything you need to know before your first appointment.</p>
+      </div>
+      <div style="max-width:720px;margin:0 auto;" class="fade-in-up">
+        <div class="accordion-item">
+          <button class="accordion-header" id="faq1-btn" aria-expanded="false" aria-controls="faq1">Does cupping therapy hurt? <span class="accordion-arrow">▼</span></button>
+          <div class="accordion-body" id="faq1" role="region" aria-labelledby="faq1-btn">Most clients describe cupping as a deep pressure sensation rather than pain — similar to a deep tissue massage. The level of suction is always adjusted to your comfort. Some mild redness or circular marks are normal and typically fade within 3–10 days.</div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-header" id="faq2-btn" aria-expanded="false" aria-controls="faq2">How many sessions will I need? <span class="accordion-arrow">▼</span></button>
+          <div class="accordion-body" id="faq2" role="region" aria-labelledby="faq2-btn">This varies depending on your condition. Many clients notice improvement after a single session. For chronic conditions, we typically recommend a course of 4–6 sessions, spaced 1–2 weeks apart. We will discuss a personalised plan during your initial consultation.</div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-header" id="faq3-btn" aria-expanded="false" aria-controls="faq3">What should I do before my appointment? <span class="accordion-arrow">▼</span></button>
+          <div class="accordion-body" id="faq3" role="region" aria-labelledby="faq3-btn">We recommend eating a light meal 1–2 hours before your session, avoiding alcohol for 24 hours prior, and staying well hydrated. Wear or bring comfortable, loose-fitting clothing. Avoid applying lotion or oil to the treatment area on the day.</div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-header" id="faq4-btn" aria-expanded="false" aria-controls="faq4">Who is cupping therapy suitable for? <span class="accordion-arrow">▼</span></button>
+          <div class="accordion-body" id="faq4" role="region" aria-labelledby="faq4-btn">Cupping is suitable for most adults. However, it may not be appropriate if you have certain skin conditions, blood disorders, are pregnant, or are on blood thinners. A full health consultation is conducted before every treatment to ensure it is safe and suitable for you.</div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-header" id="faq5-btn" aria-expanded="false" aria-controls="faq5">Are the marks from cupping permanent? <span class="accordion-arrow">▼</span></button>
+          <div class="accordion-body" id="faq5" role="region" aria-labelledby="faq5-btn">No. The circular marks (petechiae) are temporary and are caused by blood being drawn to the surface. They typically range from pink to dark purple depending on stagnation levels, and fade naturally within 3–10 days. They are not bruises and are rarely painful.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <div class="cta-banner">
+    <div class="cta-banner-inner container">
+      <span class="section-label" style="color:var(--amber-light);">Ready to Begin?</span>
+      <h2>Book Your Cupping Therapy Session</h2>
+      <p>Spaces fill quickly. Book your appointment today and take the first step towards feeling your best.</p>
+      <div class="cta-banner-actions">
+        <a href="contact.html#book" class="btn btn-amber btn-lg" id="therapy-cta-book">🗓 Book Online</a>
+        <a href="https://wa.me/[NUMBER]?text=Hello%2C+I%27d+like+to+book+a+cupping+therapy+session." class="btn btn-white btn-lg" target="_blank" rel="noopener" id="therapy-cta-wa">💬 Book via WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <span class="footer-logo-name">CuppingCare</span>
+            <span class="footer-logo-tagline">Wellness &amp; Training</span>
+            <p class="footer-about">Your trusted cupping therapy clinic in [City].</p>
+            <div class="footer-socials">
+              <a href="#" class="social-btn" aria-label="Facebook">f</a>
+              <a href="#" class="social-btn" aria-label="Instagram">📷</a>
+              <a href="#" class="social-btn" aria-label="YouTube">▶</a>
+              <a href="https://wa.me/[NUMBER]" class="social-btn" aria-label="WhatsApp" target="_blank" rel="noopener">💬</a>
+            </div>
+          </div>
+          <div>
+            <div class="footer-heading">Quick Links</div>
+            <ul class="footer-links">
+              <li><a href="index.html" class="footer-link">Home</a></li>
+              <li><a href="about.html" class="footer-link">About Us</a></li>
+              <li><a href="therapy.html" class="footer-link">Therapy Services</a></li>
+              <li><a href="training.html" class="footer-link">Training Courses</a></li>
+              <li><a href="contact.html" class="footer-link">Contact Us</a></li>
+            </ul>
+          </div>
+          <div>
+            <div class="footer-heading">Treatments</div>
+            <ul class="footer-links">
+              <li><a href="#fire-cupping" class="footer-link">Fire Cupping</a></li>
+              <li><a href="#silicone-cupping" class="footer-link">Silicone Cupping</a></li>
+              <li><a href="#full-body" class="footer-link">Full Body Treatment</a></li>
+              <li><a href="#facial-cupping" class="footer-link">Facial Cupping</a></li>
+              <li><a href="#sports-cupping" class="footer-link">Sports Recovery</a></li>
+              <li><a href="#hijama" class="footer-link">Hijama Wet Cupping</a></li>
+            </ul>
+          </div>
+          <div>
+            <div class="footer-heading">Contact Us</div>
+            <div class="footer-contact-item"><span class="footer-contact-icon">📍</span><span>[Street Address]<br/>[City], [Postcode]</span></div>
+            <div class="footer-contact-item"><span class="footer-contact-icon">📞</span><a href="tel:+440000000000" style="color:rgba(255,255,255,0.75);">[Phone Number]</a></div>
+            <div class="footer-contact-item"><span class="footer-contact-icon">💬</span><a href="https://wa.me/[NUMBER]" style="color:rgba(255,255,255,0.75);" target="_blank" rel="noopener">[WhatsApp Number]</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© <span class="footer-year"></span> CuppingCare Wellness. All rights reserved.</span>
+        <span>Designed with 🌿 | [City], [Country]</span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/[NUMBER]" class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    <span class="wa-float-label">Chat on WhatsApp</span>
+  </a>
+
+  <script>
+    document.querySelectorAll('.footer-year').forEach(el => el.textContent = new Date().getFullYear());
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 50));
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobile-menu');
+    hamburger.addEventListener('click', () => {
+      const isOpen = hamburger.classList.toggle('open');
+      mobileMenu.classList.toggle('open', isOpen);
+      hamburger.setAttribute('aria-expanded', isOpen);
+    });
+    // Accordion
+    document.querySelectorAll('.accordion-header').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const isOpen = btn.classList.contains('open');
+        document.querySelectorAll('.accordion-header').forEach(b => { b.classList.remove('open'); b.setAttribute('aria-expanded', 'false'); });
+        document.querySelectorAll('.accordion-body').forEach(b => b.classList.remove('open'));
+        if (!isOpen) {
+          btn.classList.add('open');
+          btn.setAttribute('aria-expanded', 'true');
+          btn.nextElementSibling.classList.add('open');
+        }
+      });
+    });
+    // Service nav highlight
+    const serviceLinks = document.querySelectorAll('.service-nav-link');
+    serviceLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        serviceLinks.forEach(l => l.classList.remove('active-nav'));
+        link.classList.add('active-nav');
+      });
+    });
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) { setTimeout(() => entry.target.classList.add('visible'), i * 80); observer.unobserve(entry.target); }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.fade-in-up').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>

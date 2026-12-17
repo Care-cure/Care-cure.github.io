@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cupping Therapy Training Courses | CuppingCare Wellness</title>
+  <meta name="description" content="Accredited cupping therapy training courses in [City]. Foundation to advanced level. CPD certified. Perfect for health professionals and career changers." />
+  <meta name="keywords" content="cupping therapy course [City], cupping therapy training, learn cupping therapy, CPD cupping course, hijama training" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>" />
+  <style>
+    .course-detail {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 48px;
+    }
+    .course-header {
+      padding: 40px 48px;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 24px;
+    }
+    .course-header-left { flex: 1; min-width: 280px; }
+    .course-header-right { text-align: right; }
+    .course-price-box {
+      background: var(--teal-pale);
+      border-radius: var(--radius-md);
+      padding: 24px 32px;
+      text-align: center;
+      min-width: 180px;
+    }
+    .course-price-label { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--grey-dark); margin-bottom: 6px; }
+    .course-price-amount { font-family: var(--font-serif); font-size: 2.5rem; font-weight: 700; color: var(--teal-dark); line-height: 1; margin-bottom: 4px; }
+    .course-price-note { font-size: 0.8rem; color: var(--grey-dark); }
+    .course-body { padding: 0 48px 40px; }
+    .course-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      padding: 20px 48px;
+      background: var(--teal-pale);
+      border-top: 1px solid rgba(45,122,122,.1);
+      border-bottom: 1px solid rgba(45,122,122,.1);
+      margin-bottom: 32px;
+    }
+    .course-meta-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--teal-dark);
+    }
+    .course-tag {
+      display: inline-block;
+      background: var(--teal);
+      color: var(--white);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      border-radius: var(--radius-pill);
+      padding: 5px 16px;
+      margin-bottom: 14px;
+      margin-right: 8px;
+    }
+    .course-tag.amber { background: var(--amber); }
+    .module-list { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 20px 0 28px; }
+    .module-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      background: var(--grey-soft);
+      font-size: 0.875rem;
+    }
+    .module-num { color: var(--teal); font-weight: 700; flex-shrink: 0; }
+    .who-is-it-for {
+      background: var(--teal-pale);
+      border-radius: var(--radius-sm);
+      padding: 20px 24px;
+      margin: 20px 0 28px;
+    }
+    .who-is-it-for h4 { color: var(--teal-dark); margin-bottom: 12px; }
+    .who-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .who-tag {
+      background: var(--white);
+      color: var(--teal-dark);
+      border: 1px solid var(--teal-light);
+      border-radius: var(--radius-pill);
+      padding: 5px 14px;
+      font-size: 0.8rem;
+      font-weight: 500;
+    }
+    @media (max-width: 768px) {
+      .course-header { padding: 28px 24px; }
+      .course-body { padding: 0 24px 32px; }
+      .course-meta { padding: 16px 24px; }
+      .module-list { grid-template-columns: 1fr; }
+      .course-header-right { width: 100%; }
+      .course-price-box { text-align: left; display: flex; align-items: center; gap: 20px; }
+    }
+  </style>
+</head>
+<body class="page-transition">
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="index.html" class="nav-logo">
+          <span class="nav-logo-name">CuppingCare</span>
+          <span class="nav-logo-tagline">Wellness &amp; Training</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="therapy.html" class="nav-link">Therapy</a></li>
+          <li><a href="training.html" class="nav-link active" aria-current="page">Training</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="contact.html#enquiry" class="btn btn-primary nav-cta">Enquire Now</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About Us</a>
+      <a href="therapy.html" class="nav-link">Therapy Services</a>
+      <a href="training.html" class="nav-link">Training Courses</a>
+      <a href="contact.html" class="nav-link">Contact Us</a>
+      <a href="contact.html#enquiry" class="btn btn-primary">Enquire Now</a>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero-content">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span>/</span><span>Training Courses</span>
+        </nav>
+        <h1>Cupping Therapy Training Courses</h1>
+        <p>Accredited, hands-on training for aspiring and existing practitioners. Launch or advance your therapy career with confidence.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST STRIP -->
+  <section class="section-sm bg-teal-pale">
+    <div class="container">
+      <div class="trust-bar-inner" style="justify-content:flex-start;gap:40px;">
+        <div class="trust-item" style="color:var(--text-body);">
+          <span class="trust-icon">🎓</span><span>CPD Accredited</span>
+        </div>
+        <div class="trust-item" style="color:var(--text-body);">
+          <span class="trust-icon">👐</span><span>100% Hands-On Practice</span>
+        </div>
+        <div class="trust-item" style="color:var(--text-body);">
+          <span class="trust-icon">👥</span><span>Small Group Sizes</span>
+        </div>
+        <div class="trust-item" style="color:var(--text-body);">
+          <span class="trust-icon">📜</span><span>Certificate on Completion</span>
+        </div>
+        <div class="trust-item" style="color:var(--text-body);">
+          <span class="trust-icon">🤝</span><span>Ongoing Mentorship</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAINING INTRO IMAGE -->
+  <section class="section">
+    <div class="container">
+      <div class="split-section reverse">
+        <div class="split-img-wrap">
+          <img src="images/training_course.png" alt="Students learning cupping therapy in a professional training environment" width="600" height="750" loading="lazy" />
+          <div class="split-img-badge">
+            <div class="badge-icon">🏅</div>
+            <div>
+              <div class="badge-text-top">Accredited by</div>
+              <div class="badge-text-main">[CPD Body]</div>
+            </div>
+          </div>
+        </div>
+        <div class="fade-in-up">
+          <span class="section-label">Why Train With Us?</span>
+          <h2 class="section-title">Build a Career You're Passionate About</h2>
+          <p>Our training courses are designed to give you everything you need to practise cupping therapy confidently and professionally. Whether you're brand new to therapy or an experienced practitioner looking to add cupping to your skillset, we have the right course for you.</p>
+          <p style="margin-bottom:32px;">All courses are taught by our lead therapist with [X]+ years of clinical experience, in an intimate, hands-on environment with real client practice included.</p>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:32px;">
+            <div style="background:var(--teal-pale);border-radius:var(--radius-sm);padding:18px;">
+              <div style="font-size:1.5rem;margin-bottom:6px;">👥</div>
+              <div style="font-weight:700;color:var(--text-dark);margin-bottom:4px;">Max [X] Students</div>
+              <div style="font-size:0.85rem;color:var(--grey-dark);">Intimate learning environment</div>
+            </div>
+            <div style="background:var(--teal-pale);border-radius:var(--radius-sm);padding:18px;">
+              <div style="font-size:1.5rem;margin-bottom:6px;">📍</div>
+              <div style="font-weight:700;color:var(--text-dark);margin-bottom:4px;">[City] Based</div>
+              <div style="font-size:0.85rem;color:var(--grey-dark);">Real clinic environment</div>
+            </div>
+            <div style="background:var(--teal-pale);border-radius:var(--radius-sm);padding:18px;">
+              <div style="font-size:1.5rem;margin-bottom:6px;">📅</div>
+              <div style="font-weight:700;color:var(--text-dark);margin-bottom:4px;">Flexible Dates</div>
+              <div style="font-size:0.85rem;color:var(--grey-dark);">Weekday &amp; weekend options</div>
+            </div>
+            <div style="background:var(--teal-pale);border-radius:var(--radius-sm);padding:18px;">
+              <div style="font-size:1.5rem;margin-bottom:6px;">💳</div>
+              <div style="font-weight:700;color:var(--text-dark);margin-bottom:4px;">Payment Plans</div>
+              <div style="font-size:0.85rem;color:var(--grey-dark);">Deposit to secure your place</div>
+            </div>
+          </div>
+          <a href="contact.html#enquiry" class="btn btn-primary" id="training-enquire-cta">Make an Enquiry</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSES -->
+  <section class="section bg-cream">
+    <div class="container">
+      <div class="text-center fade-in-up" style="margin-bottom:48px;">
+        <span class="section-label">Our Courses</span>
+        <h2>Choose Your Learning Path</h2>
+        <p class="section-subtitle">From your first day in therapy to advanced multi-modality practice — we have a course to take you there.</p>
+      </div>
+
+      <!-- Foundation Course -->
+      <article class="course-detail fade-in-up" id="foundation">
+        <div class="course-header">
+          <div class="course-header-left">
+            <span class="course-tag">🌱 Beginner Friendly</span>
+            <span class="course-tag amber">Most Popular</span>
+            <h2 style="margin-bottom:10px;">Foundation Cupping Therapy Course</h2>
+            <p style="color:var(--grey-dark);max-width:540px;">Perfect for complete beginners. Learn the essential theory, safety protocols, and hands-on techniques needed to safely practise dry cupping therapy.</p>
+          </div>
+          <div class="course-header-right">
+            <div class="course-price-box">
+              <div class="course-price-label">Course Fee</div>
+              <div class="course-price-amount">£[XXX]</div>
+              <div class="course-price-note">Deposit from £[XX]</div>
+            </div>
+          </div>
+        </div>
+        <div class="course-meta">
+          <div class="course-meta-item">📅 <span><strong>Duration:</strong> 1 Day</span></div>
+          <div class="course-meta-item">📍 <span><strong>Location:</strong> [City] Clinic</span></div>
+          <div class="course-meta-item">👥 <span><strong>Group Size:</strong> Max [X] students</span></div>
+          <div class="course-meta-item">🎓 <span><strong>Certificate:</strong> CPD Foundation Certificate</span></div>
+          <div class="course-meta-item">🗓 <span><strong>Next Date:</strong> [Date TBC] — <a href="contact.html#enquiry" style="color:var(--teal);">Enquire for dates</a></span></div>
+        </div>
+        <div class="course-body">
+          <h4 style="margin-bottom:12px;">What You'll Learn:</h4>
+          <div class="module-list" role="list">
+            <div class="module-item" role="listitem"><span class="module-num">01</span><span>History &amp; theory of cupping therapy</span></div>
+            <div class="module-item" role="listitem"><span class="module-num">02</span><span>Anatomy &amp; physiology for cupping</span></div>
+            <div class="module-item" role="listitem"><span class="module-num">03</span><span>Equipment types &amp; usage</span></div>
+            <div class="module-item" role="listitem"><span class="module-num">04</span><span>Contraindications &amp; safety</span></div>
+            <div class="module-item" role="listitem"><span class="module-num">05</span><span>Dry fire cupping technique</span></div>
+            <div class="module-item" role="listitem"><span class="module-num">06</span><span>Silicone cupping technique</span></div>
+            <div class="module-item" role="listitem"><span class="module-num">07</span><span>Client consultation &amp; record-keeping</span></div>
+            <div class="module-item" role="listitem"><span class="module-num">08</span><span>Aftercare &amp; home-care advice</span></div>
+          </div>
+          <div class="who-is-it-for">
+            <h4>Who Is This Course For?</h4>
+            <div class="who-tags">
+              <span class="who-tag">Complete Beginners</span>
+              <span class="who-tag">Massage Therapists</span>
+              <span class="who-tag">Beauty Therapists</span>
+              <span class="who-tag">Healthcare Professionals</span>
+              <span class="who-tag">Career Changers</span>
+              <span class="who-tag">Sports Therapists</span>
+            </div>
+          </div>
+          <p style="font-size:0.875rem;color:var(--grey-dark);margin-bottom:24px;">✅ Equipment &amp; study materials included &nbsp;|&nbsp; ✅ Lunch provided &nbsp;|&nbsp; ✅ Certificate issued same day</p>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;">
+            <a href="contact.html#enquiry" class="btn btn-primary" id="enrol-foundation">Enquire &amp; Enrol</a>
+            <a href="https://wa.me/[NUMBER]?text=Hello%2C+I%27d+like+to+enquire+about+the+Foundation+Cupping+Course." class="btn btn-outline" target="_blank" rel="noopener">💬 Ask via WhatsApp</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Advanced Course -->
+      <article class="course-detail fade-in-up" id="advanced">
+        <div class="course-header" style="background:linear-gradient(to right, var(--teal-pale), var(--white));">
+          <div class="course-header-left">
+            <span class="course-tag" style="background:var(--teal-dark);">⭐ Advanced Level</span>
+            <h2 style="margin-bottom:10px;">Advanced Cupping Therapy Diploma</h2>
+            <p style="color:var(--grey-dark);max-width:540px;">A comprehensive multi-day programme taking you from foundation to advanced cupping practitioner, including wet cupping (Hijama) and sports applications.</p>
+          </div>
+          <div class="course-header-right">
+            <div class="course-price-box" style="background:linear-gradient(135deg,var(--teal-pale),#c9f0f0);">
+              <div class="course-price-label">Course Fee</div>
+              <div class="course-price-amount">£[XXX]</div>
+              <div class="course-price-note">Payment plans available</div>
+            </div>
+          </div>
+        </div>
+        <div class="course-meta">
+          <div class="course-meta-item">📅 <span><strong>Duration:</strong> 2–3 Days</span></div>
+          <div class="course-meta-item">📍 <span><strong>Location:</strong> [City] Clinic</span></div>
+          <div class="course-meta-item">👥 <span><strong>Group Size:</strong> Max [X] students</span></div>
+          <div class="course-meta-item">🎓 <span><strong>Certificate:</strong> CPD Advanced Diploma</span></div>
+          <div class="course-meta-item">🗓 <span><strong>Next Date:</strong> <a href="contact.html#enquiry" style="color:var(--teal);">Enquire for upcoming dates</a></span></div>
+        </div>
+        <div class="course-body">
+          <h4 style="margin-bottom:12px;">Advanced Curriculum Includes:</h4>
+          <div class="module-list" role="list">
+            <div class="module-item" role="listitem"><span class="module-num">01</span><span>All Foundation course content</span></div>
+            <div class="module-item" role="listitem"><span class="module-num">02</span><span>Wet cupping (Hijama) theory &amp; practice</span></div>
+            <div class="module-item" role="listitem"><span class="module-num">03</span><span>Sports &amp; rehabilitation cupping</span></div>
+            <div class="module-item" role="listitem"><span class="module-num">04</span><span>Facial &amp; cosmetic cupping</span></div>
+            <div class="module-item" role="listitem"><span class="module-num">05</span><span>Meridian &amp; acupressure points</span></div>
+            <div class="module-item" role="listitem"><span class="module-num">06</span><span>Business setup &amp; insurance guidance</span></div>
+            <div class="module-item" role="listitem"><span class="module-num">07</span><span>Live model &amp; real client sessions</span></div>
+            <div class="module-item" role="listitem"><span class="module-num">08</span><span>Post-course mentorship session</span></div>
+          </div>
+          <div class="who-is-it-for">
+            <h4>Who Is This Course For?</h4>
+            <div class="who-tags">
+              <span class="who-tag">Foundation Graduates</span>
+              <span class="who-tag">Experienced Therapists</span>
+              <span class="who-tag">Nurses &amp; Physiotherapists</span>
+              <span class="who-tag">Hijama Practitioners</span>
+              <span class="who-tag">Sports Coaches</span>
+              <span class="who-tag">Clinic Owners</span>
+            </div>
+          </div>
+          <p style="font-size:0.875rem;color:var(--grey-dark);margin-bottom:24px;">✅ All equipment provided &nbsp;|&nbsp; ✅ Course manual included &nbsp;|&nbsp; ✅ Post-course support &nbsp;|&nbsp; ✅ Insurance guidance</p>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;">
+            <a href="contact.html#enquiry" class="btn btn-primary" id="enrol-advanced">Enquire &amp; Enrol</a>
+            <a href="https://wa.me/[NUMBER]?text=Hello%2C+I%27d+like+to+enquire+about+the+Advanced+Cupping+Diploma." class="btn btn-outline" target="_blank" rel="noopener">💬 Ask via WhatsApp</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- CPD Short Course -->
+      <article class="course-detail fade-in-up" id="cpd">
+        <div class="course-header">
+          <div class="course-header-left">
+            <span class="course-tag" style="background:#6c757d;">🕐 Half Day</span>
+            <h2 style="margin-bottom:10px;">CPD Refresher &amp; Specialist Workshops</h2>
+            <p style="color:var(--grey-dark);max-width:540px;">Short specialist sessions for qualified practitioners looking to refresh their skills or add a new technique to their practice. Available on selected dates throughout the year.</p>
+          </div>
+          <div class="course-header-right">
+            <div class="course-price-box">
+              <div class="course-price-label">Workshop Fee</div>
+              <div class="course-price-amount">£[XX]</div>
+              <div class="course-price-note">Per workshop</div>
+            </div>
+          </div>
+        </div>
+        <div class="course-meta">
+          <div class="course-meta-item">📅 <span><strong>Duration:</strong> Half Day (3–4 hours)</span></div>
+          <div class="course-meta-item">🗓 <span><strong>Schedule:</strong> Selected Saturdays</span></div>
+          <div class="course-meta-item">🎓 <span><strong>Certificate:</strong> CPD Points Awarded</span></div>
+        </div>
+        <div class="course-body">
+          <h4 style="margin-bottom:12px;">Available Workshop Topics:</h4>
+          <div class="module-list" role="list">
+            <div class="module-item" role="listitem"><span class="module-num">•</span><span>Facial &amp; Cosmetic Cupping</span></div>
+            <div class="module-item" role="listitem"><span class="module-num">•</span><span>Hijama Technique Refresher</span></div>
+            <div class="module-item" role="listitem"><span class="module-num">•</span><span>Sports &amp; Athletes Cupping</span></div>
+            <div class="module-item" role="listitem"><span class="module-num">•</span><span>Paediatric &amp; Geriatric Cupping</span></div>
+          </div>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;">
+            <a href="contact.html#enquiry" class="btn btn-primary" id="enrol-cpd">Enquire About Workshops</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- COMPARE TABLE -->
+  <section class="section">
+    <div class="container">
+      <div class="text-center fade-in-up" style="margin-bottom:40px;">
+        <span class="section-label">Compare Courses</span>
+        <h2>Which Course Is Right For You?</h2>
+      </div>
+      <div style="overflow-x:auto;" class="fade-in-up">
+        <table style="width:100%;border-collapse:collapse;min-width:600px;" role="table" aria-label="Course comparison">
+          <thead>
+            <tr style="background:var(--teal-dark);color:var(--white);">
+              <th style="padding:16px;text-align:left;border-radius:var(--radius-sm) 0 0 0;">Feature</th>
+              <th style="padding:16px;text-align:center;">Foundation</th>
+              <th style="padding:16px;text-align:center;">Advanced Diploma</th>
+              <th style="padding:16px;text-align:center;border-radius:0 var(--radius-sm) 0 0;">CPD Workshop</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid #e8eded;">
+              <td style="padding:14px 16px;font-weight:600;">Duration</td>
+              <td style="padding:14px 16px;text-align:center;">1 Day</td>
+              <td style="padding:14px 16px;text-align:center;background:var(--teal-pale);">2–3 Days</td>
+              <td style="padding:14px 16px;text-align:center;">Half Day</td>
+            </tr>
+            <tr style="border-bottom:1px solid #e8eded;">
+              <td style="padding:14px 16px;font-weight:600;">Prior Experience Required</td>
+              <td style="padding:14px 16px;text-align:center;">None</td>
+              <td style="padding:14px 16px;text-align:center;background:var(--teal-pale);">Recommended</td>
+              <td style="padding:14px 16px;text-align:center;">Qualified Therapist</td>
+            </tr>
+            <tr style="border-bottom:1px solid #e8eded;">
+              <td style="padding:14px 16px;font-weight:600;">Fire Cupping Technique</td>
+              <td style="padding:14px 16px;text-align:center;">✅</td>
+              <td style="padding:14px 16px;text-align:center;background:var(--teal-pale);">✅</td>
+              <td style="padding:14px 16px;text-align:center;">Topic Dependent</td>
+            </tr>
+            <tr style="border-bottom:1px solid #e8eded;">
+              <td style="padding:14px 16px;font-weight:600;">Wet Cupping / Hijama</td>
+              <td style="padding:14px 16px;text-align:center;">❌</td>
+              <td style="padding:14px 16px;text-align:center;background:var(--teal-pale);">✅</td>
+              <td style="padding:14px 16px;text-align:center;">Topic Dependent</td>
+            </tr>
+            <tr style="border-bottom:1px solid #e8eded;">
+              <td style="padding:14px 16px;font-weight:600;">Sports Application</td>
+              <td style="padding:14px 16px;text-align:center;">❌</td>
+              <td style="padding:14px 16px;text-align:center;background:var(--teal-pale);">✅</td>
+              <td style="padding:14px 16px;text-align:center;">Topic Dependent</td>
+            </tr>
+            <tr style="border-bottom:1px solid #e8eded;">
+              <td style="padding:14px 16px;font-weight:600;">CPD Certificate</td>
+              <td style="padding:14px 16px;text-align:center;">✅</td>
+              <td style="padding:14px 16px;text-align:center;background:var(--teal-pale);">✅ Diploma</td>
+              <td style="padding:14px 16px;text-align:center;">✅</td>
+            </tr>
+            <tr style="border-bottom:1px solid #e8eded;">
+              <td style="padding:14px 16px;font-weight:600;">Business Guidance</td>
+              <td style="padding:14px 16px;text-align:center;">❌</td>
+              <td style="padding:14px 16px;text-align:center;background:var(--teal-pale);">✅</td>
+              <td style="padding:14px 16px;text-align:center;">❌</td>
+            </tr>
+            <tr>
+              <td style="padding:14px 16px;font-weight:600;">Price</td>
+              <td style="padding:14px 16px;text-align:center;font-weight:700;color:var(--teal);">£[XXX]</td>
+              <td style="padding:14px 16px;text-align:center;background:var(--teal-pale);font-weight:700;color:var(--teal);">£[XXX]</td>
+              <td style="padding:14px 16px;text-align:center;font-weight:700;color:var(--teal);">£[XX]</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section bg-cream">
+    <div class="container">
+      <div class="text-center fade-in-up" style="margin-bottom:40px;">
+        <span class="section-label">Common Questions</span>
+        <h2>Training Course FAQs</h2>
+      </div>
+      <div style="max-width:720px;margin:0 auto;" class="fade-in-up">
+        <div class="accordion-item">
+          <button class="accordion-header" id="tfaq1-btn" aria-expanded="false">Do I need any previous experience to join? <span class="accordion-arrow">▼</span></button>
+          <div class="accordion-body" id="tfaq1">No prior experience is needed for our Foundation Course — it is designed for complete beginners. For the Advanced Diploma, some basic knowledge or completion of the Foundation Course is recommended but not always mandatory. Contact us to discuss your background.</div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-header" id="tfaq2-btn" aria-expanded="false">Will I be able to practise legally after completing the course? <span class="accordion-arrow">▼</span></button>
+          <div class="accordion-body" id="tfaq2">Yes. Upon completion you will receive an accredited certificate that is recognised by insurance providers. You will need to obtain professional indemnity insurance before seeing paying clients. We provide guidance on this during the course.</div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-header" id="tfaq3-btn" aria-expanded="false">What is included in the course fee? <span class="accordion-arrow">▼</span></button>
+          <div class="accordion-body" id="tfaq3">All equipment, course materials, and your accredited certificate are included. Refreshments and lunch are also provided on full-day courses. Payment plans are available — a deposit is required to secure your place.</div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-header" id="tfaq4-btn" aria-expanded="false">How do I book a place on a course? <span class="accordion-arrow">▼</span></button>
+          <div class="accordion-body" id="tfaq4">Use our training enquiry form on the Contact Us page, or message us directly on WhatsApp. We'll confirm available dates and send you all the information you need to secure your place with a deposit.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <div class="cta-banner">
+    <div class="cta-banner-inner container">
+      <span class="section-label" style="color:var(--amber-light);">Start Your Journey</span>
+      <h2>Ready to Become a Cupping Therapist?</h2>
+      <p>Spaces on our courses are limited. Enquire today to find out about upcoming dates and secure your place.</p>
+      <div class="cta-banner-actions">
+        <a href="contact.html#enquiry" class="btn btn-amber btn-lg" id="training-cta-enquire">📋 Training Enquiry</a>
+        <a href="https://wa.me/[NUMBER]?text=Hello%2C+I%27d+like+to+find+out+more+about+your+cupping+therapy+training+courses." class="btn btn-white btn-lg" target="_blank" rel="noopener" id="training-cta-wa">💬 WhatsApp Us</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <span class="footer-logo-name">CuppingCare</span>
+            <span class="footer-logo-tagline">Wellness &amp; Training</span>
+            <p class="footer-about">Your trusted cupping therapy clinic and training centre in [City].</p>
+            <div class="footer-socials">
+              <a href="#" class="social-btn" aria-label="Facebook">f</a>
+              <a href="#" class="social-btn" aria-label="Instagram">📷</a>
+              <a href="#" class="social-btn" aria-label="YouTube">▶</a>
+              <a href="https://wa.me/[NUMBER]" class="social-btn" aria-label="WhatsApp" target="_blank" rel="noopener">💬</a>
+            </div>
+          </div>
+          <div>
+            <div class="footer-heading">Quick Links</div>
+            <ul class="footer-links">
+              <li><a href="index.html" class="footer-link">Home</a></li>
+              <li><a href="about.html" class="footer-link">About Us</a></li>
+              <li><a href="therapy.html" class="footer-link">Therapy Services</a></li>
+              <li><a href="training.html" class="footer-link">Training Courses</a></li>
+              <li><a href="contact.html" class="footer-link">Contact Us</a></li>
+            </ul>
+          </div>
+          <div>
+            <div class="footer-heading">Courses</div>
+            <ul class="footer-links">
+              <li><a href="#foundation" class="footer-link">Foundation Course</a></li>
+              <li><a href="#advanced" class="footer-link">Advanced Diploma</a></li>
+              <li><a href="#cpd" class="footer-link">CPD Workshops</a></li>
+              <li><a href="contact.html#enquiry" class="footer-link">Make an Enquiry</a></li>
+            </ul>
+          </div>
+          <div>
+            <div class="footer-heading">Contact Us</div>
+            <div class="footer-contact-item"><span class="footer-contact-icon">📍</span><span>[Street Address]<br/>[City], [Postcode]</span></div>
+            <div class="footer-contact-item"><span class="footer-contact-icon">📞</span><a href="tel:+440000000000" style="color:rgba(255,255,255,0.75);">[Phone Number]</a></div>
+            <div class="footer-contact-item"><span class="footer-contact-icon">💬</span><a href="https://wa.me/[NUMBER]" style="color:rgba(255,255,255,0.75);" target="_blank" rel="noopener">[WhatsApp Number]</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© <span class="footer-year"></span> CuppingCare Wellness. All rights reserved.</span>
+        <span>Designed with 🌿 | [City], [Country]</span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/[NUMBER]" class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    <span class="wa-float-label">Chat on WhatsApp</span>
+  </a>
+
+  <script>
+    document.querySelectorAll('.footer-year').forEach(el => el.textContent = new Date().getFullYear());
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 50));
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobile-menu');
+    hamburger.addEventListener('click', () => {
+      const isOpen = hamburger.classList.toggle('open');
+      mobileMenu.classList.toggle('open', isOpen);
+      hamburger.setAttribute('aria-expanded', isOpen);
+    });
+    document.querySelectorAll('.accordion-header').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const isOpen = btn.classList.contains('open');
+        document.querySelectorAll('.accordion-header').forEach(b => { b.classList.remove('open'); b.setAttribute('aria-expanded', 'false'); });
+        document.querySelectorAll('.accordion-body').forEach(b => b.classList.remove('open'));
+        if (!isOpen) { btn.classList.add('open'); btn.setAttribute('aria-expanded', 'true'); btn.nextElementSibling.classList.add('open'); }
+      });
+    });
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) { setTimeout(() => entry.target.classList.add('visible'), i * 100); observer.unobserve(entry.target); }
+      });
+    }, { threshold: 0.08 });
+    document.querySelectorAll('.fade-in-up').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>

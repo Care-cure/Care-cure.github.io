@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Book Appointment | CuppingCare Wellness [City]</title>
+  <meta name="description" content="Contact CuppingCare Wellness in [City]. Book a cupping therapy appointment, enquire about our training courses, or get directions. We'd love to hear from you." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>" />
+  <style>
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.6fr;
+      gap: 48px;
+      align-items: flex-start;
+    }
+    .contact-sidebar {
+      position: sticky;
+      top: 90px;
+    }
+    .info-block {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      padding: 32px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 24px;
+    }
+    .info-block-title {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--teal-dark);
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--teal-pale);
+    }
+    .info-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--grey-soft);
+    }
+    .info-row:last-child { border-bottom: none; }
+    .info-row-icon {
+      width: 40px;
+      height: 40px;
+      background: var(--teal-pale);
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+    .info-row-content { flex: 1; }
+    .info-row-label { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--grey-dark); margin-bottom: 2px; }
+    .info-row-value { font-size: 0.925rem; font-weight: 600; color: var(--text-dark); line-height: 1.4; }
+    .info-row-link { color: var(--teal); font-weight: 600; font-size: 0.925rem; text-decoration: none; transition: var(--transition); }
+    .info-row-link:hover { color: var(--teal-dark); }
+    .wa-contact-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      padding: 16px;
+      background: #25D366;
+      color: var(--white);
+      border-radius: var(--radius-sm);
+      font-weight: 700;
+      font-size: 1rem;
+      transition: var(--transition);
+      text-decoration: none;
+      margin-top: 8px;
+    }
+    .wa-contact-btn:hover { background: #128C7E; transform: translateY(-2px); }
+    .form-tabs {
+      display: flex;
+      gap: 4px;
+      background: var(--grey-soft);
+      padding: 4px;
+      border-radius: var(--radius-sm);
+      margin-bottom: 32px;
+    }
+    .form-tab {
+      flex: 1;
+      padding: 12px 16px;
+      border: none;
+      background: none;
+      border-radius: var(--radius-sm);
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--grey-dark);
+      cursor: pointer;
+      transition: var(--transition);
+      text-align: center;
+    }
+    .form-tab.active {
+      background: var(--white);
+      color: var(--teal-dark);
+      box-shadow: var(--shadow-sm);
+    }
+    .form-pane { display: none; }
+    .form-pane.active { display: block; }
+    @media (max-width: 900px) {
+      .contact-layout { grid-template-columns: 1fr; }
+      .contact-sidebar { position: static; }
+    }
+  </style>
+</head>
+<body class="page-transition">
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="index.html" class="nav-logo">
+          <span class="nav-logo-name">CuppingCare</span>
+          <span class="nav-logo-tagline">Wellness &amp; Training</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="therapy.html" class="nav-link">Therapy</a></li>
+          <li><a href="training.html" class="nav-link">Training</a></li>
+          <li><a href="contact.html" class="nav-link active" aria-current="page">Contact</a></li>
+        </ul>
+        <a href="#book" class="btn btn-primary nav-cta">Book Now</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About Us</a>
+      <a href="therapy.html" class="nav-link">Therapy Services</a>
+      <a href="training.html" class="nav-link">Training Courses</a>
+      <a href="contact.html" class="nav-link">Contact Us</a>
+      <a href="#book" class="btn btn-primary">Book Now</a>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero-content">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span>/</span><span>Contact Us</span>
+        </nav>
+        <h1>Get in Touch</h1>
+        <p>Book an appointment, enquire about our training courses, or simply say hello. We'd love to hear from you and look forward to welcoming you to CuppingCare.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN CONTACT SECTION -->
+  <section class="section" id="book">
+    <div class="container">
+      <div class="contact-layout">
+
+        <!-- Sidebar Info -->
+        <aside class="contact-sidebar">
+          <!-- Contact Details -->
+          <div class="info-block">
+            <div class="info-block-title">📞 Contact Details</div>
+            <div class="info-row">
+              <div class="info-row-icon">📞</div>
+              <div class="info-row-content">
+                <div class="info-row-label">Phone</div>
+                <a href="tel:+440000000000" class="info-row-link">[Phone Number]</a>
+              </div>
+            </div>
+            <div class="info-row">
+              <div class="info-row-icon">💬</div>
+              <div class="info-row-content">
+                <div class="info-row-label">WhatsApp</div>
+                <a href="https://wa.me/[NUMBER]" class="info-row-link" target="_blank" rel="noopener">[WhatsApp Number]</a>
+              </div>
+            </div>
+            <div class="info-row">
+              <div class="info-row-icon">✉️</div>
+              <div class="info-row-content">
+                <div class="info-row-label">Email</div>
+                <a href="mailto:info@cuppingcare.com" class="info-row-link">info@[yourdomain].com</a>
+              </div>
+            </div>
+            <div class="info-row">
+              <div class="info-row-icon">📍</div>
+              <div class="info-row-content">
+                <div class="info-row-label">Address</div>
+                <div class="info-row-value">[Street Address]<br/>[City], [Postcode]</div>
+              </div>
+            </div>
+            <a href="https://wa.me/[NUMBER]?text=Hello%2C+I%27d+like+to+book+an+appointment." class="wa-contact-btn" target="_blank" rel="noopener" id="wa-contact-main">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+              Message Us on WhatsApp
+            </a>
+          </div>
+
+          <!-- Opening Hours -->
+          <div class="info-block">
+            <div class="info-block-title">🕐 Opening Hours</div>
+            <table class="hours-table" aria-label="Opening hours">
+              <tbody>
+                <tr>
+                  <td>Monday</td>
+                  <td><span class="hours-open">9:00 – 18:00</span></td>
+                </tr>
+                <tr>
+                  <td>Tuesday</td>
+                  <td><span class="hours-open">9:00 – 18:00</span></td>
+                </tr>
+                <tr>
+                  <td>Wednesday</td>
+                  <td><span class="hours-open">9:00 – 18:00</span></td>
+                </tr>
+                <tr>
+                  <td>Thursday</td>
+                  <td><span class="hours-open">9:00 – 20:00</span></td>
+                </tr>
+                <tr>
+                  <td>Friday</td>
+                  <td><span class="hours-open">9:00 – 18:00</span></td>
+                </tr>
+                <tr>
+                  <td>Saturday</td>
+                  <td><span class="hours-open">10:00 – 16:00</span></td>
+                </tr>
+                <tr>
+                  <td>Sunday</td>
+                  <td><span class="hours-closed">Closed</span></td>
+                </tr>
+              </tbody>
+            </table>
+            <p style="font-size:0.8rem;color:var(--grey-dark);margin-top:12px;">💡 Evening &amp; weekend appointments may be available on request.</p>
+          </div>
+        </aside>
+
+        <!-- Forms -->
+        <main>
+          <!-- Tab Switcher -->
+          <div class="form-tabs" role="tablist" aria-label="Contact form tabs">
+            <button class="form-tab active" id="tab-book" role="tab" aria-selected="true" aria-controls="pane-book" onclick="switchTab('book')">
+              🗓 Book Appointment
+            </button>
+            <button class="form-tab" id="tab-enquiry" role="tab" aria-selected="false" aria-controls="pane-enquiry" onclick="switchTab('enquiry')">
+              📚 Training Enquiry
+            </button>
+            <button class="form-tab" id="tab-general" role="tab" aria-selected="false" aria-controls="pane-general" onclick="switchTab('general')">
+              ✉️ General Contact
+            </button>
+          </div>
+
+          <!-- BOOKING FORM -->
+          <div class="form-pane active" id="pane-book" role="tabpanel" aria-labelledby="tab-book">
+            <div class="form-section">
+              <span class="section-label">Book Your Treatment</span>
+              <h2 class="section-title" style="font-size:1.8rem;margin-bottom:8px;">Appointment Booking</h2>
+              <p style="color:var(--grey-dark);margin-bottom:28px;font-size:0.95rem;">Complete the form below and we'll confirm your appointment within 24 hours. Alternatively, <a href="https://wa.me/[NUMBER]" style="color:var(--teal);font-weight:600;" target="_blank" rel="noopener">message us on WhatsApp</a> for faster booking.</p>
+
+              <form id="booking-form" novalidate aria-label="Appointment booking form">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="book-firstname">First Name *</label>
+                    <input type="text" id="book-firstname" name="firstname" placeholder="Your first name" required autocomplete="given-name" />
+                  </div>
+                  <div class="form-group">
+                    <label for="book-lastname">Last Name *</label>
+                    <input type="text" id="book-lastname" name="lastname" placeholder="Your last name" required autocomplete="family-name" />
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="book-email">Email Address *</label>
+                    <input type="email" id="book-email" name="email" placeholder="your@email.com" required autocomplete="email" />
+                  </div>
+                  <div class="form-group">
+                    <label for="book-phone">Phone Number *</label>
+                    <input type="tel" id="book-phone" name="phone" placeholder="+44 7000 000000" required autocomplete="tel" />
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="book-service">Treatment Type *</label>
+                  <select id="book-service" name="service" required>
+                    <option value="" disabled selected>Select a treatment</option>
+                    <option value="fire-cupping">Fire Cupping</option>
+                    <option value="silicone-cupping">Silicone Cup Massage</option>
+                    <option value="full-body">Full Body Cupping Treatment</option>
+                    <option value="facial-cupping">Facial Cupping &amp; Rejuvenation</option>
+                    <option value="sports-cupping">Sports Recovery Cupping</option>
+                    <option value="hijama">Hijama (Wet Cupping)</option>
+                    <option value="unsure">Not Sure — Please Advise</option>
+                  </select>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="book-date">Preferred Date *</label>
+                    <input type="date" id="book-date" name="date" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="book-time">Preferred Time *</label>
+                    <select id="book-time" name="time" required>
+                      <option value="" disabled selected>Select a time</option>
+                      <option value="morning">Morning (9am–12pm)</option>
+                      <option value="afternoon">Afternoon (12pm–4pm)</option>
+                      <option value="evening">Evening (4pm–8pm)</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="book-newclient">Are you a new client?</label>
+                  <select id="book-newclient" name="newclient">
+                    <option value="yes">Yes, this will be my first visit</option>
+                    <option value="no">No, I've been before</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="book-notes">Health Notes / Additional Information</label>
+                  <textarea id="book-notes" name="notes" placeholder="Please let us know about any health conditions, areas of concern, or specific goals for your session..."></textarea>
+                </div>
+                <div class="form-group">
+                  <label style="display:flex;align-items:flex-start;gap:10px;cursor:pointer;font-weight:400;">
+                    <input type="checkbox" id="book-consent" name="consent" required style="width:auto;margin-top:3px;" />
+                    <span>I consent to CuppingCare Wellness storing my details to process this enquiry. We will never share your information with third parties. *</span>
+                  </label>
+                </div>
+                <div class="form-submit">
+                  <button type="submit" class="btn btn-primary btn-lg" id="book-submit-btn">🗓 Submit Booking Request</button>
+                </div>
+                <p class="form-note">* We'll contact you within 24 hours to confirm your appointment. For same-day booking, please call or WhatsApp us directly.</p>
+                <div class="form-success" id="book-success" role="alert" aria-live="polite">
+                  <span style="font-size:1.5rem;">✅</span>
+                  <span>Thank you! Your booking request has been received. We'll be in touch within 24 hours to confirm your appointment.</span>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <!-- TRAINING ENQUIRY FORM -->
+          <div class="form-pane" id="pane-enquiry" role="tabpanel" aria-labelledby="tab-enquiry">
+            <div class="form-section" id="enquiry">
+              <span class="section-label">Training Courses</span>
+              <h2 class="section-title" style="font-size:1.8rem;margin-bottom:8px;">Training Course Enquiry</h2>
+              <p style="color:var(--grey-dark);margin-bottom:28px;font-size:0.95rem;">Interested in our cupping therapy training? Fill in the form and we'll send you full course details, upcoming dates, and pricing.</p>
+
+              <form id="enquiry-form" novalidate aria-label="Training enquiry form">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="enq-firstname">First Name *</label>
+                    <input type="text" id="enq-firstname" name="firstname" placeholder="Your first name" required autocomplete="given-name" />
+                  </div>
+                  <div class="form-group">
+                    <label for="enq-lastname">Last Name *</label>
+                    <input type="text" id="enq-lastname" name="lastname" placeholder="Your last name" required autocomplete="family-name" />
+                  </div>
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="enq-email">Email Address *</label>
+                    <input type="email" id="enq-email" name="email" placeholder="your@email.com" required autocomplete="email" />
+                  </div>
+                  <div class="form-group">
+                    <label for="enq-phone">Phone / WhatsApp *</label>
+                    <input type="tel" id="enq-phone" name="phone" placeholder="+44 7000 000000" required autocomplete="tel" />
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="enq-course">Which course are you interested in? *</label>
+                  <select id="enq-course" name="course" required>
+                    <option value="" disabled selected>Select a course</option>
+                    <option value="foundation">Foundation Cupping Therapy Course (1 Day)</option>
+                    <option value="advanced">Advanced Cupping Therapy Diploma (2–3 Days)</option>
+                    <option value="cpd">CPD Refresher / Specialist Workshop</option>
+                    <option value="unsure">Not sure — please advise</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="enq-background">Your Current Background / Occupation</label>
+                  <select id="enq-background" name="background">
+                    <option value="" disabled selected>Select your background</option>
+                    <option value="complete-beginner">Complete Beginner — No therapy background</option>
+                    <option value="massage">Massage Therapist</option>
+                    <option value="beauty">Beauty Therapist</option>
+                    <option value="healthcare">Healthcare Professional (nurse, physio, etc.)</option>
+                    <option value="sports">Sports Therapist / Coach</option>
+                    <option value="existing-cupping">Existing Cupping Practitioner</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="enq-dates">Preferred Training Dates / Availability</label>
+                  <input type="text" id="enq-dates" name="dates" placeholder="e.g., Weekends preferred, January onwards..." />
+                </div>
+                <div class="form-group">
+                  <label for="enq-message">Any Questions or Additional Information?</label>
+                  <textarea id="enq-message" name="message" placeholder="Tell us a bit about your goals and any questions you have about the course..."></textarea>
+                </div>
+                <div class="form-group">
+                  <label style="display:flex;align-items:flex-start;gap:10px;cursor:pointer;font-weight:400;">
+                    <input type="checkbox" id="enq-consent" name="consent" required style="width:auto;margin-top:3px;" />
+                    <span>I consent to CuppingCare Wellness contacting me about training course information. *</span>
+                  </label>
+                </div>
+                <div class="form-submit">
+                  <button type="submit" class="btn btn-primary btn-lg" id="enq-submit-btn">📚 Send Training Enquiry</button>
+                </div>
+                <div class="form-success" id="enq-success" role="alert" aria-live="polite">
+                  <span style="font-size:1.5rem;">✅</span>
+                  <span>Thank you for your enquiry! We'll be in touch within 24 hours with full course details and upcoming dates.</span>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <!-- GENERAL CONTACT FORM -->
+          <div class="form-pane" id="pane-general" role="tabpanel" aria-labelledby="tab-general">
+            <div class="form-section">
+              <span class="section-label">Say Hello</span>
+              <h2 class="section-title" style="font-size:1.8rem;margin-bottom:8px;">General Enquiry</h2>
+              <p style="color:var(--grey-dark);margin-bottom:28px;font-size:0.95rem;">Have a question that doesn't fit the other categories? Drop us a message and we'll get back to you as soon as possible.</p>
+
+              <form id="general-form" novalidate aria-label="General contact form">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="gen-name">Your Name *</label>
+                    <input type="text" id="gen-name" name="name" placeholder="Full name" required autocomplete="name" />
+                  </div>
+                  <div class="form-group">
+                    <label for="gen-email">Email Address *</label>
+                    <input type="email" id="gen-email" name="email" placeholder="your@email.com" required autocomplete="email" />
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="gen-subject">Subject *</label>
+                  <input type="text" id="gen-subject" name="subject" placeholder="What is your enquiry about?" required />
+                </div>
+                <div class="form-group">
+                  <label for="gen-message">Message *</label>
+                  <textarea id="gen-message" name="message" placeholder="Your message..." required style="min-height:160px;"></textarea>
+                </div>
+                <div class="form-group">
+                  <label style="display:flex;align-items:flex-start;gap:10px;cursor:pointer;font-weight:400;">
+                    <input type="checkbox" id="gen-consent" name="consent" required style="width:auto;margin-top:3px;" />
+                    <span>I consent to CuppingCare Wellness storing my details to process this enquiry. *</span>
+                  </label>
+                </div>
+                <div class="form-submit">
+                  <button type="submit" class="btn btn-primary btn-lg" id="gen-submit-btn">✉️ Send Message</button>
+                </div>
+                <div class="form-success" id="gen-success" role="alert" aria-live="polite">
+                  <span style="font-size:1.5rem;">✅</span>
+                  <span>Message received! We'll reply to your enquiry within 24 hours.</span>
+                </div>
+              </form>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP SECTION -->
+  <section class="section bg-cream">
+    <div class="container">
+      <div class="text-center fade-in-up" style="margin-bottom:40px;">
+        <span class="section-label">Find Us</span>
+        <h2>Our Location</h2>
+        <p class="section-subtitle">[Street Address], [City], [Postcode] — Easy parking available nearby.</p>
+      </div>
+      <div class="map-container fade-in-up" role="complementary" aria-label="Map showing our location">
+        <!-- 
+          PLACEHOLDER: Replace the content below with your actual Google Maps embed.
+          To get your embed code:
+          1. Go to maps.google.com
+          2. Search for your business address
+          3. Click "Share" → "Embed a map"
+          4. Copy the <iframe> code and paste it here, replacing this placeholder div.
+        -->
+        <div class="map-placeholder">
+          <div class="map-icon">📍</div>
+          <h3 style="color:var(--teal-dark);margin-bottom:8px;">[Business Name]</h3>
+          <p>[Street Address]</p>
+          <p>[City], [Postcode]</p>
+          <p style="margin-top:16px;font-size:0.85rem;color:var(--grey-mid);">Replace this with your Google Maps embed</p>
+          <a href="https://maps.google.com/?q=[Your+Address]" target="_blank" rel="noopener" class="btn btn-primary btn-sm" style="margin-top:16px;" id="open-maps-contact">Open in Google Maps</a>
+        </div>
+      </div>
+      <div class="contact-info-grid" style="margin-top:40px;margin-bottom:0;">
+        <div class="contact-info-card">
+          <div class="contact-info-icon">🚗</div>
+          <div>
+            <div class="contact-info-label">Parking</div>
+            <div class="contact-info-value">[Parking info — e.g., Free parking on [Street]]</div>
+          </div>
+        </div>
+        <div class="contact-info-card">
+          <div class="contact-info-icon">🚌</div>
+          <div>
+            <div class="contact-info-label">Public Transport</div>
+            <div class="contact-info-value">[e.g., 2 mins walk from [Station/Stop]]</div>
+          </div>
+        </div>
+        <div class="contact-info-card">
+          <div class="contact-info-icon">♿</div>
+          <div>
+            <div class="contact-info-label">Accessibility</div>
+            <div class="contact-info-value">[e.g., Step-free access available. Please contact us in advance.]</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <span class="footer-logo-name">CuppingCare</span>
+            <span class="footer-logo-tagline">Wellness &amp; Training</span>
+            <p class="footer-about">Your trusted cupping therapy clinic and training centre in [City].</p>
+            <div class="footer-socials">
+              <a href="#" class="social-btn" aria-label="Facebook">f</a>
+              <a href="#" class="social-btn" aria-label="Instagram">📷</a>
+              <a href="#" class="social-btn" aria-label="YouTube">▶</a>
+              <a href="https://wa.me/[NUMBER]" class="social-btn" aria-label="WhatsApp" target="_blank" rel="noopener">💬</a>
+            </div>
+          </div>
+          <div>
+            <div class="footer-heading">Quick Links</div>
+            <ul class="footer-links">
+              <li><a href="index.html" class="footer-link">Home</a></li>
+              <li><a href="about.html" class="footer-link">About Us</a></li>
+              <li><a href="therapy.html" class="footer-link">Therapy Services</a></li>
+              <li><a href="training.html" class="footer-link">Training Courses</a></li>
+              <li><a href="contact.html" class="footer-link">Contact Us</a></li>
+            </ul>
+          </div>
+          <div>
+            <div class="footer-heading">Services</div>
+            <ul class="footer-links">
+              <li><a href="therapy.html" class="footer-link">Fire Cupping</a></li>
+              <li><a href="therapy.html" class="footer-link">Silicone Cupping</a></li>
+              <li><a href="therapy.html" class="footer-link">Full Body Treatment</a></li>
+              <li><a href="training.html" class="footer-link">Foundation Course</a></li>
+              <li><a href="training.html" class="footer-link">Advanced Diploma</a></li>
+            </ul>
+          </div>
+          <div>
+            <div class="footer-heading">Contact Us</div>
+            <div class="footer-contact-item"><span class="footer-contact-icon">📍</span><span>[Street Address]<br/>[City], [Postcode]</span></div>
+            <div class="footer-contact-item"><span class="footer-contact-icon">📞</span><a href="tel:+440000000000" style="color:rgba(255,255,255,0.75);">[Phone Number]</a></div>
+            <div class="footer-contact-item"><span class="footer-contact-icon">💬</span><a href="https://wa.me/[NUMBER]" style="color:rgba(255,255,255,0.75);" target="_blank" rel="noopener">[WhatsApp Number]</a></div>
+            <div class="footer-contact-item"><span class="footer-contact-icon">✉️</span><a href="mailto:info@cuppingcare.com" style="color:rgba(255,255,255,0.75);">info@[yourdomain].com</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© <span class="footer-year"></span> CuppingCare Wellness. All rights reserved.</span>
+        <span>Designed with 🌿 | [City], [Country]</span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/[NUMBER]" class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    <span class="wa-float-label">Chat on WhatsApp</span>
+  </a>
+
+  <script>
+    document.querySelectorAll('.footer-year').forEach(el => el.textContent = new Date().getFullYear());
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 50));
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobile-menu');
+    hamburger.addEventListener('click', () => {
+      const isOpen = hamburger.classList.toggle('open');
+      mobileMenu.classList.toggle('open', isOpen);
+      hamburger.setAttribute('aria-expanded', isOpen);
+    });
+
+    // Tab switching
+    function switchTab(tabName) {
+      document.querySelectorAll('.form-tab').forEach(t => { t.classList.remove('active'); t.setAttribute('aria-selected', 'false'); });
+      document.querySelectorAll('.form-pane').forEach(p => p.classList.remove('active'));
+      document.getElementById('tab-' + tabName).classList.add('active');
+      document.getElementById('tab-' + tabName).setAttribute('aria-selected', 'true');
+      document.getElementById('pane-' + tabName).classList.add('active');
+    }
+
+    // Check URL hash for tab
+    window.addEventListener('load', () => {
+      if (window.location.hash === '#enquiry') switchTab('enquiry');
+      else if (window.location.hash === '#general') switchTab('general');
+      // Set min date for booking
+      const dateInput = document.getElementById('book-date');
+      if (dateInput) {
+        const today = new Date();
+        dateInput.min = today.toISOString().split('T')[0];
+      }
+    });
+
+    // Form submission handlers
+    function handleFormSubmit(formId, successId, btnId) {
+      const form = document.getElementById(formId);
+      const success = document.getElementById(successId);
+      const btn = document.getElementById(btnId);
+      if (!form) return;
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (!form.checkValidity()) { form.reportValidity(); return; }
+        btn.disabled = true;
+        btn.textContent = '⏳ Sending...';
+        setTimeout(() => {
+          form.style.opacity = '0.5';
+          form.style.pointerEvents = 'none';
+          success.classList.add('show');
+          success.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }, 1200);
+      });
+    }
+
+    handleFormSubmit('booking-form', 'book-success', 'book-submit-btn');
+    handleFormSubmit('enquiry-form', 'enq-success', 'enq-submit-btn');
+    handleFormSubmit('general-form', 'gen-success', 'gen-submit-btn');
+
+    // Fade-in-up
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) { setTimeout(() => entry.target.classList.add('visible'), i * 80); observer.unobserve(entry.target); }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.fade-in-up').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
